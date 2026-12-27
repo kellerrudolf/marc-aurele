@@ -17,7 +17,7 @@ Un extrait de la réponse, copié tel quel :
 Il faut Claude Code et Git. Dans un terminal :
 
 ```
-git clone https://github.com/rudolfkeller81-cloud/marc-aurele "$HOME/.claude/skills/marc-aurele"
+git clone https://github.com/kellerrudolf/marc-aurele "$HOME/.claude/skills/marc-aurele"
 ```
 
 Les douze livres sont téléchargés en même temps : rien d'autre à récupérer.
